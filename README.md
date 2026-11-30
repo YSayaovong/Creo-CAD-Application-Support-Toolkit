@@ -111,3 +111,10 @@ These capabilities are proposed extensions and are not included in the current i
 ## Related project
 
 [Engineering Change & Revision Tracker](https://github.com/YSayaovong/Engineering-Change-Revision-Tracker)
+
+## Application support practice labs
+
+- [Interactive incident desk](labs/support-desk.html): download and open locally; practice prioritization, diagnosis, resolution and verification, then export JSON evidence.
+- [PowerShell diagnostics](labs/Get-CadDiagnostics.ps1): run with `-ConfigPath` pointing to a synthetic config.pro file. Reports option counts, repeated option names and detected CAD process counts without changing CAD settings. Use a new output path to avoid overwriting reports.
+
+AI-assisted practice artifacts; execution and learner verification pending. No production ITSM integration or actual CAD administration is claimed.
