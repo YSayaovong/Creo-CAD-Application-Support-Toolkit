@@ -118,3 +118,11 @@ These capabilities are proposed extensions and are not included in the current i
 - [PowerShell diagnostics](labs/Get-CadDiagnostics.ps1): run with `-ConfigPath` pointing to a synthetic config.pro file. Reports option counts, repeated option names and detected CAD process counts without changing CAD settings. Use a new output path to avoid overwriting reports.
 
 AI-assisted practice artifacts; execution and learner verification pending. No production ITSM integration or actual CAD administration is claimed.
+
+## Python practice projects
+
+Standalone learning extensions using generic formulas and fictional data. Each folder contains running instructions, exercises and automated tests.
+
+- [SQLite CAD issue and resolution tracker](python_projects/cad_error_tracker/README.md)
+- [Read-only CAD file audit](python_projects/cad_file_audit/README.md)
+- [Engineering configuration workbench (all seven tools in Tkinter)](python_projects/configuration_workbench/README.md)
